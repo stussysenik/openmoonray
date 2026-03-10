@@ -25,6 +25,25 @@ To clone this repository along with the submodules:
 You can get started building MoonRay on Linux or MacOS, or a container by reading the [Building MoonRay](https://docs.openmoonray.org/getting-started/installation/building-moonray/) documentatation website.
 
 
+### Experimental Zig Control Plane
+
+This fork also carries an experimental Zig wrapper/control-plane project at `tools/moonray-zig`.
+
+It currently provides:
+
+- a small `.mz.json` scene format
+- deterministic `.rdla` generation
+- `doctor`, `init-example`, and `render` commands
+- local source-tree awareness so it can prefer a built `moonray` binary from this worktree before falling back to `PATH`
+
+Run it with:
+
+```bash
+cd tools/moonray-zig
+zig build test
+zig build run -- doctor
+```
+
 
 ### Developer Quick Start
 
