@@ -6,6 +6,9 @@ MoonRay is an open source, production path-tracing renderer, that efficiently re
 
 ### License
 
+![Demo](demo.gif)
+
+
 MoonRay is released under the [Apache License, Version 2.0](LICENSE), which is a free, open source software license developed and maintained by the Apache Software Foundation.
 
 ### Contributions
